@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Buka Puasa Bersama PT. Surabaya Acetyelen</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --emerald: #064e3b;
+            --gold: #d4af37;
+            --cream: #fdfbf7;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--cream);
+            color: var(--emerald);
+            scroll-behavior: smooth;
+        }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .font-accent { font-family: 'Cinzel', serif; }
+
+        .hero-gradient {
+            background: linear-gradient(rgba(6, 78, 59, 0.85), rgba(6, 78, 59, 0.95)),
+                        url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=1600');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .islamic-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l2.5 7.5L40 10l-7.5 2.5L30 20l-2.5-7.5L20 10l7.5-2.5L30 0zm0 40l2.5 7.5L40 50l-7.5 2.5L30 60l-2.5-7.5L20 50l7.5-2.5L30 40zM0 30l7.5-2.5L10 20l2.5 7.5L20 30l-7.5 2.5L10 40l-2.5-7.5L0 30zm40 0l7.5-2.5L50 20l2.5 7.5L60 30l-7.5 2.5L50 40l-2.5-7.5L40 30z' fill='%23d4af37' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+
+        .card {
+            background: white;
+            border-radius: 1rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .btn-gold {
+            background-color: var(--gold);
+            color: var(--emerald);
+            transition: all 0.3s ease;
+        }
+        .btn-gold:hover {
+            background-color: #bfa030;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade { animation: fadeIn 1s ease-out forwards; }
+    </style>
+</head>
+<body class="islamic-pattern">
+
+    <!-- Hero Section (Bagian Utama) -->
+    <header class="relative min-h-[85vh] flex items-center justify-center text-center px-4 hero-gradient text-white overflow-hidden">
+        <div class="max-w-4xl z-10 animate-fade">
+            <div class="mb-6 flex justify-center">
+                <span class="text-5xl text-[#d4af37]">🌙</span>
+            </div>
+            <h2 class="font-accent text-lg tracking-[0.3em] mb-4 text-[#d4af37]">RAMADAN KAREEM</h2>
+            <h1 class="font-serif text-4xl md:text-6xl font-bold mb-4">Buka Puasa Bersama <br>& Doa Bersama</h1>
+            <p class="text-xl md:text-2xl font-light mb-8 italic">Keluarga Besar PT. Surabaya Acetyelen</p>
+            <div class="h-1 w-24 bg-[#d4af37] mx-auto mb-8"></div>
+            <p class="text-lg md:text-xl tracking-wide max-w-2xl mx-auto font-light leading-relaxed">
+                “Merajut Kebersamaan, Menguatkan Silaturahmi di Bulan Ramadan”
+            </p>
+        </div>
+    </header>
+
+    <!-- Detail Acara Section -->
+    <section class="py-20 px-4">
+        <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <!-- Kartu Lokasi & Waktu -->
+            <div class="card p-8 md:p-12 border-t-4 border-[#d4af37] animate-fade">
+                <h3 class="font-serif text-3xl mb-8 border-b pb-4 border-gray-100">Waktu & Tempat</h3>
+                
+                <div class="space-y-6 text-[#064e3b]">
+                    <div class="flex items-start">
+                        <div class="bg-[#f3f4f6] p-3 rounded-lg mr-4 text-xl">📅</div>
+                        <div>
+                            <p class="font-semibold text-gray-500 uppercase text-xs tracking-widest">Tanggal</p>
+                            <p class="text-lg font-semibold">1 Maret</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <div class="bg-[#f3f4f6] p-3 rounded-lg mr-4 text-xl">⏰</div>
+                        <div>
+                            <p class="font-semibold text-gray-500 uppercase text-xs tracking-widest">Waktu</p>
+                            <p class="text-lg font-semibold">16.00 WIB – Selesai</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <div class="bg-[#f3f4f6] p-3 rounded-lg mr-4 text-xl">📍</div>
+                        <div>
+                            <p class="font-semibold text-gray-500 uppercase text-xs tracking-widest">Lokasi</p>
+                            <p class="text-lg leading-relaxed">
+                                Jl. Pringgodani Permai No.33 Blok B2, RT.21/RW3, <br>
+                                Kendal Bakung, Balongbendo, <br>
+                                Kabupaten Sidoarjo, Jawa Timur
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="https://www.google.com/maps/search/?api=1&query=Jl.+Pringgodani+Permai+No.33+Blok+B2+Sidoarjo" 
+                   target="_blank"
+                   class="mt-10 flex items-center justify-center w-full py-4 btn-gold font-bold rounded-lg transition-all text-center">
+                    Buka Lokasi di Google Maps
+                </a>
+            </div>
+
+            <!-- Rundown Acara -->
+            <div class="space-y-8 text-center md:text-left animate-fade">
+                <h3 class="font-serif text-4xl text-[#064e3b]">Rundown Acara</h3>
+                <div class="relative space-y-8 pl-8 border-l-2 border-[#d4af37]/30">
+                    <div class="relative">
+                        <div class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-[#d4af37]"></div>
+                        <h4 class="font-bold text-lg text-[#064e3b]">Pembukaan</h4>
+                        <p class="text-gray-600 text-sm italic">Sambutan hangat dari pimpinan perusahaan</p>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-[#d4af37]"></div>
+                        <h4 class="font-bold text-lg text-[#064e3b]">Tausiyah Ramadan</h4>
+                        <p class="text-gray-600 text-sm italic">Siraman rohani penyejuk hati menjelang berbuka</p>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-[#d4af37]"></div>
+                        <h4 class="font-bold text-lg text-[#064e3b]">Doa Bersama</h4>
+                        <p class="text-gray-600 text-sm italic">Memohon keberkahan untuk kita semua</p>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-[#d4af37]"></div>
+                        <h4 class="font-bold text-lg text-[#d4af37]">Buka Puasa</h4>
+                        <p class="text-gray-600 text-sm italic">Ramah tamah dan menikmati hidangan iftar</p>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-[#d4af37]"></div>
+                        <h4 class="font-bold text-lg text-[#064e3b]">Shalat Maghrib Berjamaah</h4>
+                        <p class="text-gray-600 text-sm italic">Menunaikan ibadah bersama-sama</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pesan Kebersamaan -->
+    <section class="py-24 bg-[#064e3b] text-white text-center px-4 relative overflow-hidden">
+        <div class="absolute top-0 right-0 p-12 opacity-10">
+            <svg width="240" height="240" viewBox="0 0 100 100" fill="white">
+                <path d="M50 5C25.1 5 5 25.1 5 50s20.1 45 45 45 45-20.1 45-45S74.9 5 50 5zm0 85c-22.1 0-40-17.9-40-40s17.9-40 40-40 40 17.9 40 40-17.9 40-40 40z" />
+            </svg>
+        </div>
+        
+        <div class="max-w-3xl mx-auto relative z-10">
+            <h3 class="font-serif text-3xl mb-8">Pesan Silaturahmi</h3>
+            <p class="text-lg leading-relaxed font-light mb-8 text-gray-200">
+                Ramadan bukan hanya tentang menahan lapar dan dahaga, melainkan tentang mempererat ikatan hati dan saling memaafkan. Di tengah kesibukan profesional kita, momen ini adalah waktu yang tepat bagi segenap keluarga besar PT. Surabaya Acetyelen untuk berkumpul dalam kehangatan, memperkuat sinergi, dan mensyukuri setiap langkah perjuangan kita bersama.
+            </p>
+            <div class="h-px w-20 bg-[#d4af37] mx-auto mb-8"></div>
+            <p class="text-[#d4af37] italic font-serif text-2xl">
+                "Barangsiapa yang ingin diluangkan rezekinya dan dipanjangkan umurnya, maka hendaklah ia menyambung silaturahmi."
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 bg-white text-center">
+        <div class="mb-8 opacity-40">
+            <svg width="60" height="60" viewBox="0 0 100 100" class="mx-auto" fill="#064e3b">
+                <path d="M50 10 L60 40 L90 40 L65 60 L75 90 L50 70 L25 90 L35 60 L10 40 L40 40 Z" />
+            </svg>
+        </div>
+        <p class="text-[#064e3b] font-accent tracking-[0.4em] text-sm mb-3">PT. SURABAYA ACETYELEN</p>
+        <p class="text-gray-400 text-xs font-light tracking-widest uppercase">Kendal Bakung, Sidoarjo &bull; Jawa Timur</p>
+    </footer>
+
+</body>
+  </html>
